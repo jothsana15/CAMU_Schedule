@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "../calculator"
+		},
+		{
+			"path": "../exp 7"
+		},
+		{
+			"path": "../exp 1"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.port": 5501,
+		"liveServer.settings.multiRootWorkspaceName": "exp 7"
+	}
+}
